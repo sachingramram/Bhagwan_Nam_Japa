@@ -45,7 +45,7 @@ function countLoose(cleanedChunk, normTarget) {
 }
 
 const PRESETS = [
-  "सीता राम","राम","ॐ नमः शिवाय","राधे राधे","हरे कृष्ण",
+  "सीताराम","राम","ओम नमः शिवाय","राधा","हरे कृष्ण",
   "जय श्री राम","जय माता दी","जय हनुमान",
 ];
 const STORAGE = { target:"japa_target", count:"japa_count", loose:"japa_loose", transcript:"japa_transcript" };
@@ -281,7 +281,7 @@ export default function App() {
 
       <header className="hero">
         <div className={`om ${isListening ? "pulse" : ""}`} aria-hidden="true">🕉️</div>
-        <h1>हिंदू नाम जप</h1>
+        <h1>भगवान नाम जप</h1>
         <p className="tag">“नाम जप ही परम साधना है”</p>
       </header>
 
